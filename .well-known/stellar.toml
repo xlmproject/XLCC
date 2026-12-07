@@ -5,7 +5,7 @@ NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
 ORG_NAME = "XLCC"
 ORG_URL = "https://xlcc.pages.dev/"
 ORG_DESCRIPTION = "XLCC digital asset information on the Stellar network."
-ORG_LOGO = "https://xlcc.pages.dev/assets/xlcc-logo.svg"
+ORG_LOGO = "https://xlcc.pages.dev/xlcc-logo.svg"
 
 [[CURRENCIES]]
 code = "XLCC"
@@ -13,4 +13,4 @@ issuer = "GCWLWT5TB2TTX33F232G4ENJ6X473GMOXEKCCXXI7BMEVWF4RLEKUXCC"
 display_decimals = 7
 name = "XLCC"
 desc = "XLCC is a digital token issued on the Stellar network. Visit the project website for asset information and trading access."
-image = "https://xlcc.pages.dev/assets/xlcc-logo.svg"
+image = "https://xlcc.pages.devxlcc-logo.svg"
