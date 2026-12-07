@@ -3,7 +3,7 @@ VERSION = "2.0.0"
 [DOCUMENTATION]
 ORG_NAME = "XLCC"
 ORG_URL = "https://xlcc.pages.dev"
-ORG_LOGO = "https://xlcc.pages.dev/logo.png"
+ORG_LOGO = "https://xlcc.pages.dev/XLCC.png"
 ORG_DESCRIPTION = "XLCC is a high-performance digital token built on the Stellar blockchain, designed for fast, secure, and low-cost transactions."
 ORG_OFFICIAL_EMAIL = "support@xlcc.pages.dev"
 ORG_SUPPORT_EMAIL = "support@xlcc.pages.dev"
@@ -14,6 +14,6 @@ issuer = "GCWLWT5TB2TTX33F232G4ENJ6X473GMOXEKCCXXI7BMEVWF4RLEKUXCC"
 display_decimals = 7
 name = "XLCC Token"
 desc = "A high-performance token on the Stellar network. The buyer holds full, definitive ownership of the tokens."
-image = "https://xlcc.pages.dev/logo.png"
+image = "https://xlcc.pages.dev/XLCC.png"
 is_unlimited = false
 is_asset_anchored = false
